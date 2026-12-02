@@ -3,6 +3,7 @@ return [
     'Meer lezen…' => '더 읽기…',
     'Fout' => '오류',
     'Er ging iets mis bij het laden van deze pagina!' => '이 페이지를 불러오는 중에 문제가 발생했습니다!',
+    'Pagina niet gevonden.' => '페이지를 찾을 수 없습니다.',
 
     'Inloggen' => '로그인',
     'Als u inloggegevens hebt gekregen voor deze website, dan kunt u hieronder inloggen.' => '이 웹사이트의 계정이 있다면 아래에서 로그인할 수 있습니다.',
@@ -90,5 +91,13 @@ return [
     'Symbols' => '심볼',
     'DEB package' => 'DEB 패키지',
     'RPM package' => 'RPM 패키지',
-    '(latest)' => '(최신 버전)'
+    '(latest)' => '(최신 버전)',
+
+    'openrct2.multiplayer.serverlist' => '서버 목록',
+    'openrct2.multiplayer.serverlist.server' => '서버',
+    'openrct2.multiplayer.serverlist.players' => '플레이어',
+    'openrct2.multiplayer.serverlist.date' => '날짜',
+    'openrct2.multiplayer.serverlist.version' => '버전',
+
+    'openrct2.yearmonth' => '%2$d년 %1$s',
 ];
