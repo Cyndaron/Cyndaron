@@ -14,7 +14,7 @@
         }
     },
     "require": {
-        "php": "^8.1",
+        "php": "^8.3",
         "ext-pdo": "*",
         "ext-imagick": "*",
         "ext-json": "*",
@@ -37,7 +37,6 @@
         "ext-imap": "*"
     },
     "require-dev": {
-        "roave/security-advisories": "dev-master",
         "phpstan/phpstan": "~1.12.0",
         "friendsofphp/php-cs-fixer": "*",
         "phpstan/phpstan-strict-rules": "^1.4"
