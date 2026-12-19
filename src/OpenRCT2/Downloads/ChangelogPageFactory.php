@@ -17,6 +17,7 @@ use function sprintf;
 use function str_ends_with;
 use function assert;
 use function is_string;
+use function htmlentities;
 
 final class ChangelogPageFactory
 {
